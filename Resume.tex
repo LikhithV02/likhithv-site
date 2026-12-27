@@ -46,7 +46,7 @@ Applied AI engineer with 2+ years of experience building and evaluating enterpri
 \section*{Selected projects}
 \entry{Refund Agent \enspace|\enspace Agent evaluation and reliability}{\href{https://likhithv02.github.io/Customer-Support-Agent/}{Case study} $\cdot$ \href{https://refund-agent.likhithv.com}{Demo} $\cdot$ \href{https://github.com/LikhithV02/Customer-Support-Agent}{GitHub}}
 \begin{itemize}
-\item Built a LangGraph support agent with a deterministic refund policy check inside the tool that writes the transaction. Scored 83 conversations on each pull request. Gemini and GPT each returned the correct policy decision on all 83.
+\item Built a LangGraph support agent with a deterministic refund policy check inside the tool that writes the transaction. Scored 91 conversations on each pull request, with GPT returning the correct policy decision on all 91.
 \item Ran 120 adversarial conversations with Promptfoo, including multi-turn attacks. Observed 0 unauthorized refunds or data leaks, and fixed 3 issues the tests exposed.
 \item Took customer identity from signed JWTs, and used row locks and a unique index to prevent double refunds.
 \item Load-tested the backend using Locust and a scripted LLM. A 2,500-user simulated spike completed 131,272 requests with 0 failures. Profiling and tuning raised throughput from 35 to 53 turns per second.
