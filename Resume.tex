@@ -1,0 +1,75 @@
+\documentclass[10pt,a4paper]{article}
+\usepackage[left=0.61in,right=0.61in,top=0.42in,bottom=0.38in]{geometry}
+\usepackage{enumitem,titlesec,xcolor,hyperref}
+\definecolor{ink}{HTML}{163D54}
+\definecolor{link}{HTML}{0B57D0}
+\hypersetup{colorlinks=true,urlcolor=link,pdftitle={Likhith V - Applied AI Engineer},pdfauthor={Likhith V}}
+\pagestyle{empty}
+\setlength{\parindent}{0pt}
+\setlist[itemize]{leftmargin=1.15em,itemsep=0.8pt,topsep=2pt,parsep=0pt}
+\titleformat{\section}{\large\bfseries\color{ink}}{}{0em}{}[\titlerule]
+\titlespacing*{\section}{0pt}{3.5pt}{2pt}
+\newcommand{\entry}[2]{\textbf{#1}\hfill{\small #2}\par}
+\newcommand{\client}[1]{\vspace{1pt}{\itshape\color{ink}#1}\par}
+\let\plainhref\href
+\renewcommand{\href}[2]{\plainhref{#1}{\underline{\vphantom{y}#2}}}
+\begin{document}
+{\LARGE\bfseries Likhith V}\hfill Bengaluru, India\\[3pt]
+{\large Applied AI Engineer}\\[4pt]
+{\small \href{mailto:likhithv02@gmail.com}{likhithv02@gmail.com} $|$ +91 9480417715 $|$ \href{https://likhithv.com}{likhithv.com} $|$ \href{https://www.linkedin.com/in/likhith-v-597643223/}{LinkedIn} $|$ \href{https://github.com/likhithv02}{GitHub}}
+\section*{Summary}
+Applied AI engineer with 2+ years of experience building and evaluating enterprise AI systems. Currently in a global advanced materials company's AI governance team, scoring use cases against its responsible AI policy, designing pre-deployment tests and monitoring live systems. Previously built retrieval-augmented generation (RAG) components for one of the largest insurance providers, improving measured answer accuracy by 20\% and lowering operating costs by 2\%. Also shipped Anvit, an offline document assistant on Google Play, and built an adversarially tested refund agent.
+\section*{Professional experience}
+\entry{AI Engineer \enspace|\enspace Networth Corp}{Oct 2024 -- Present}
+\client{Current client: AI governance team at a global advanced materials company}
+\begin{itemize}
+\item Evaluate AI use cases across various departments, covering in-house builds and third-party vendor products.
+\item Assess risks and mitigations, and assign each use case a risk score under the client's responsible AI (RAI) policy.
+\item Define how each use case should be evaluated and build the pre-deployment test plan.
+\item Build decks presenting each evaluation to the AI governance committee.
+\item Test and monitor use cases after deployment.
+\end{itemize}
+\client{Previous client: one of the largest insurance providers}
+\begin{itemize}
+\item Built structure-aware chunking for an insurance RAG chatbot. Kept sections, tables and lists intact where possible, repeated headers across split tables, and stored parent--child links to retain section context.
+\item Built a RAG evaluation framework that separates missing evidence from errors in how the model used it.
+\item Designed a latency-aware query-enrichment pipeline for spelling corrections, date references and compound questions. Routed simple rewrites through regex and NLP rules, reserving model calls for harder cases.
+\item Developed a synthetic data generator for structured records, semi-structured data and PDFs, preserving relationships between fields so generated examples remain internally consistent.
+\end{itemize}
+\vspace{3pt}
+\entry{AI/ML Intern \enspace|\enspace PG-AGI}{Dec 2023 -- Jun 2024}
+\begin{itemize}
+\item Led six proofs of concept and two production GenAI projects. Took HireXtra's recruiting agent from requirements to implementation, connecting candidate search, calls and transcript evaluation.
+\item Built FastAPI services to filter candidate profiles in MongoDB, trigger calls and turn transcripts into reports.
+\end{itemize}
+\section*{Selected projects}
+\entry{Refund Agent \enspace|\enspace Agent evaluation and reliability}{\href{https://likhithv02.github.io/Customer-Support-Agent/}{Case study} $\cdot$ \href{https://refund-agent.likhithv.com}{Demo} $\cdot$ \href{https://github.com/LikhithV02/Customer-Support-Agent}{GitHub}}
+\begin{itemize}
+\item Built a LangGraph support agent with a deterministic refund policy check inside the tool that writes the transaction. Scored 83 conversations on each pull request. Gemini and GPT each returned the correct policy decision on all 83.
+\item Ran 120 adversarial conversations with Promptfoo. Observed no unauthorized refunds or data leaks in those tests.
+\item Load-tested the backend using Locust and a scripted LLM. A 2,500-user simulated spike completed 131,272 requests with zero failures. Profiling and tuning raised throughput from 35 to 53 turns per second.
+\end{itemize}
+\vspace{3pt}
+\entry{DeltaVec \enspace|\enspace Incremental vector indexing}{\href{https://likhithv02.github.io/DeltaVec/}{Demo} $\cdot$ \href{https://github.com/LikhithV02/DeltaVec}{GitHub}}
+\begin{itemize}
+\item Kept a Qdrant index in sync with changing PostgreSQL records. Content hashes skip unchanged chunks, deterministic IDs make retries safe, and reconciliation removes vectors left behind by source deletions.
+\item Orchestrated syncs and data checks in Dagster. Built a FastAPI demo showing which chunks an edit re-embeds.
+\end{itemize}
+\vspace{3pt}
+\entry{Anvit \enspace|\enspace On-device document assistant}{\href{https://play.google.com/store/apps/details?id=com.likhith.anvit}{Google Play} $\cdot$ \href{https://github.com/LikhithV02/Anvit}{GitHub}}
+\begin{itemize}
+\item Shipped an Android app that answers questions about PDFs and Word documents offline with Gemma 4 and LiteRT-LM. Combined keyword and vector retrieval with citations to the source passage.
+\item Routed simple questions to a single retrieval pass and decomposed multi-document questions into subqueries. Used relevance checks to trigger a second search when evidence was weak.
+\end{itemize}
+\section*{Technical skills}
+{\small
+\textbf{Machine learning and data science}\enspace Classification, regression, feature engineering, model validation, fine-tuning, pandas, NumPy, scikit-learn, PyTorch and XGBoost.\\[1pt]
+\textbf{AI and retrieval}\enspace LangGraph, LangChain, LlamaIndex, hybrid search (BM25 and vector search), embeddings, tool calling, structured outputs, Gemma, LiteRT-LM\\[1pt]
+\textbf{Evaluation and testing}\enspace Retrieval evaluation, LLM-as-judge, Promptfoo, Opik, DeepEval, pytest, Locust, CI\\[1pt]
+\textbf{Languages and backend}\enspace Python, SQL, Kotlin, TypeScript, FastAPI, PostgreSQL, Redis, MongoDB, Qdrant, Neo4j\\[1pt]
+\textbf{Deployment and operations}\enspace Docker, Kubernetes, Cloud Run, Dagster, GitHub Actions, Prometheus
+}
+\section*{Education}
+\textbf{BE, Artificial Intelligence and Machine Learning} \hfill Dec 2020 -- May 2024\\
+Visvesvaraya Technological University, Bengaluru
+\end{document}
