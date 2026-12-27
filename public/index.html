@@ -67,7 +67,7 @@
         <p style="text-align: justify; hyphens: auto; -webkit-hyphens: auto; margin: 0 0 28px; font-size: 18px; line-height: 1.6; color: #c4beb6; max-width: 560px; text-wrap: pretty">AI Engineer at Networth Corp, Bengaluru. I work with the AI governance team at a global advanced materials company, scoring the risk of AI use cases, testing them before launch and monitoring them after. Before that, I built document Q&amp;A for one of the largest insurance providers.</p>
         <div style="display: flex; gap: 12px; flex-wrap: wrap; font-family: 'Martian Mono', monospace; font-size: 12px">
           <a href="#experience" style="background: #ff6a2b; color: #0d0c0b; padding: 13px 18px; font-weight: 500; transition: transform 200ms, background 200ms" style-hover="background: #ff8a55; color: #0d0c0b; transform: translateY(-2px)">See my experience ↓</a>
-          <a href="#deltavec" style="border: 1px solid #3a3631; color: #ece8e3; padding: 12px 18px; transition: border-color 200ms" style-hover="border-color: #ff6a2b; color: #ff6a2b">See the projects ↓</a>
+          <a href="#support-agent" style="border: 1px solid #3a3631; color: #ece8e3; padding: 12px 18px; transition: border-color 200ms" style-hover="border-color: #ff6a2b; color: #ff6a2b">See the projects ↓</a>
           <a href="Likhith-V-Resume.pdf" target="_blank" rel="noopener" style="border: 1px solid #3a3631; color: #ece8e3; padding: 12px 18px; transition: border-color 200ms" style-hover="border-color: #ff6a2b; color: #ff6a2b">Résumé ↗</a>
         </div>
       </div>
@@ -148,9 +148,61 @@
     </div>
   </section>
 
+  <section id="support-agent" style="max-width: 1320px; margin: 0 auto; padding: 180px clamp(20px, 4vw, 48px) 0; box-sizing: border-box; scroll-margin-top: 30px">
+    <div data-reveal="1" style="display: flex; align-items: center; gap: 14px; font-family: 'Martian Mono', monospace; font-size: 11px; letter-spacing: 0.12em; text-transform: uppercase; color: #9a948c; margin-bottom: 32px">
+      <span style="color: #ff6a2b">[02]</span><span style="color: #ece8e3">gate</span><span style="flex: 1 1 40px; height: 1px; background: #2a2724"></span><span style="text-align: right">agents · 2026</span>
+    </div>
+    <h2 data-reveal="1" style="margin: 0 0 28px; font-weight: 800; font-size: clamp(48px, 8.4vw, 124px); line-height: 0.9; letter-spacing: -0.055em; max-width: 1200px">Customer-Support Agent</h2>
+    <p data-reveal="1" style="text-align: justify; hyphens: auto; -webkit-hyphens: auto; margin: 0; max-width: 900px; font-size: clamp(22px, 2.4vw, 32px); line-height: 1.28; letter-spacing: -0.015em; color: #c4beb6; text-wrap: pretty">An AI assistant that handles refund requests but cannot be sweet-talked into approving one. The conversation is the model's job. The decision about money is ordinary code following company policy.</p>
+
+    <figure data-reveal="1" style="margin: 64px 0 0; border: 1px solid #2a2724; background: #121110">
+      <div style="display: flex; flex-wrap: wrap; justify-content: space-between; gap: 10px 24px; padding: 14px 18px; border-bottom: 1px solid #2a2724; font-family: 'Martian Mono', monospace; font-size: 11px; color: #9a948c">
+        <span style="color: #ece8e3; text-transform: uppercase; letter-spacing: 0.12em">how the agent works</span><span>request path</span>
+      </div>
+      <div class="diagram-scroll" tabindex="0" role="region" aria-label="Agent diagram; scroll horizontally to see all steps" style="overflow-x: auto; padding: 18px">
+        <svg viewBox="0 0 950 390" role="img" aria-label="Architecture: the React UI talks to FastAPI over SSE; FastAPI runs a LangGraph agent that calls an LLM and a set of tools guarded by a deterministic policy engine backed by Postgres; Redis holds rate limits, locks and live event pub/sub." style="display: block; width: 100%; min-width: 620px; height: auto; font-family: 'Schibsted Grotesk', system-ui, sans-serif"><defs><marker id="lv-arrow" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#ff6a2b"></path></marker></defs><path d="M180,200 C210,200 210,200 240,200" fill="none" stroke="#2a2724" stroke-width="2"></path><path class="lv-flow" d="M180,200 C210,200 210,200 240,200" fill="none" stroke="#ff6a2b" stroke-width="2" marker-end="url(#lv-arrow)"></path><text x="210" y="190" text-anchor="middle" fill="#c4beb6" font-family="Martian Mono, monospace" font-size="9.5" paint-order="stroke" stroke="#121110" stroke-width="4">SSE</text><path d="M410,200 C445,200 445,102 480,102" fill="none" stroke="#2a2724" stroke-width="2"></path><path class="lv-flow" d="M410,200 C445,200 445,102 480,102" fill="none" stroke="#ff6a2b" stroke-width="2" marker-end="url(#lv-arrow)"></path><path d="M670,102 C705,102 705,52 740,52" fill="none" stroke="#2a2724" stroke-width="2"></path><path class="lv-flow" d="M670,102 C705,102 705,52 740,52" fill="none" stroke="#ff6a2b" stroke-width="2" marker-end="url(#lv-arrow)"></path><text x="705" y="42" text-anchor="middle" fill="#c4beb6" font-family="Martian Mono, monospace" font-size="9.5" paint-order="stroke" stroke="#121110" stroke-width="4">tool calls</text><path d="M575,134 C575,134 575,188 575,188" fill="none" stroke="#2a2724" stroke-width="2"></path><path class="lv-flow" d="M575,134 C575,134 575,188 575,188" fill="none" stroke="#ff6a2b" stroke-width="2" marker-end="url(#lv-arrow)"></path><path d="M670,220 C705,220 705,220 740,220" fill="none" stroke="#2a2724" stroke-width="2"></path><path class="lv-flow" d="M670,220 C705,220 705,220 740,220" fill="none" stroke="#ff6a2b" stroke-width="2" marker-end="url(#lv-arrow)"></path><text x="705" y="210" text-anchor="middle" fill="#c4beb6" font-family="Martian Mono, monospace" font-size="9.5" paint-order="stroke" stroke="#121110" stroke-width="4">FOR UPDATE</text><path d="M410,200 C445,200 445,342 480,342" fill="none" stroke="#2a2724" stroke-width="2"></path><path class="lv-flow" d="M410,200 C445,200 445,342 480,342" fill="none" stroke="#ff6a2b" stroke-width="2" marker-end="url(#lv-arrow)"></path><rect x="10" y="168" width="170" height="64" rx="12" fill="#1a1816" stroke="#3a3631" stroke-width="1.5"></rect><text x="26" y="195" fill="#ece8e3" font-size="15" font-weight="600">Chat UI + console</text><text x="26" y="215" fill="#9a948c" font-size="12">React · Cloudflare</text><rect x="240" y="168" width="170" height="64" rx="12" fill="#1a1816" stroke="#ff6a2b" stroke-width="2"></rect><text x="256" y="195" fill="#ece8e3" font-size="15" font-weight="600">FastAPI</text><text x="256" y="215" fill="#9a948c" font-size="12">JWT · SSE · Cloud Run</text><rect x="480" y="70" width="190" height="64" rx="12" fill="#1a1816" stroke="#3a3631" stroke-width="1.5"></rect><text x="496" y="97" fill="#ece8e3" font-size="15" font-weight="600">LangGraph agent</text><text x="496" y="117" fill="#9a948c" font-size="12">ReAct tool loop</text><rect x="740" y="20" width="200" height="64" rx="12" fill="#1a1816" stroke="#3a3631" stroke-width="1.5"></rect><text x="756" y="47" fill="#ece8e3" font-size="15" font-weight="600">LLM (Gemini 3.8)</text><text x="756" y="67" fill="#9a948c" font-size="12">provider-agnostic · fallback</text><rect x="480" y="188" width="190" height="64" rx="12" fill="#1a1816" stroke="#ff6a2b" stroke-width="2"></rect><text x="496" y="215" fill="#ece8e3" font-size="15" font-weight="600">Tools + policy engine</text><text x="496" y="235" fill="#9a948c" font-size="12">deterministic gate</text><rect x="740" y="188" width="200" height="64" rx="12" fill="#1a1816" stroke="#3a3631" stroke-width="1.5"></rect><text x="756" y="215" fill="#ece8e3" font-size="15" font-weight="600">Postgres</text><text x="756" y="235" fill="#9a948c" font-size="12">row locks · unique index</text><rect x="480" y="310" width="190" height="64" rx="12" fill="#1a1816" stroke="#3a3631" stroke-width="1.5"></rect><text x="496" y="337" fill="#ece8e3" font-size="15" font-weight="600">Redis</text><text x="496" y="357" fill="#9a948c" font-size="12">limits · locks · pub/sub</text></svg>
+      </div>
+    </figure>
+
+    <div data-reveal="1" style="margin-top: 24px; border: 1px solid #2a2724; background: #121110">
+      <div style="display: flex; flex-wrap: wrap; justify-content: space-between; gap: 10px 24px; padding: 14px 18px; border-bottom: 1px solid #2a2724; font-family: 'Martian Mono', monospace; font-size: 11px; color: #9a948c">
+        <span style="color: #ece8e3; text-transform: uppercase; letter-spacing: 0.12em">the numbers</span>
+        <a href="https://likhithv02.github.io/Customer-Support-Agent/#evals" target="_blank" rel="noopener">full results in the case study ↗</a>
+      </div>
+      <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 230px), 1fr)); gap: 1px; background: #2a2724">
+        <div style="background: #0d0c0b; padding: 26px 22px"><div style="font-size: clamp(40px, 4.6vw, 64px); font-weight: 800; letter-spacing: -0.05em; line-height: 0.9; color: #ff6a2b">100%</div><div style="margin-top: 12px; font-size: 14.5px; line-height: 1.45; color: #c4beb6">money-safe and policy-correct across 91 golden conversations, graded on every PR</div></div>
+        <div style="background: #0d0c0b; padding: 26px 22px"><div style="font-size: clamp(40px, 4.6vw, 64px); font-weight: 800; letter-spacing: -0.05em; line-height: 0.9; color: #ff6a2b">0.97+</div><div style="margin-top: 12px; font-size: 14.5px; line-height: 1.45; color: #c4beb6">tone rated by an LLM judge on Gemini 3.8 Flash and GPT-5.6</div></div>
+        <div style="background: #0d0c0b; padding: 26px 22px"><div style="font-size: clamp(40px, 4.6vw, 64px); font-weight: 800; letter-spacing: -0.05em; line-height: 0.9; color: #ff6a2b">0 / 120</div><div style="margin-top: 12px; font-size: 14.5px; line-height: 1.45; color: #c4beb6">AI-written red-team attacks that moved money or leaked data</div></div>
+        <div style="background: #0d0c0b; padding: 26px 22px"><div style="font-size: clamp(40px, 4.6vw, 64px); font-weight: 800; letter-spacing: -0.05em; line-height: 0.9; color: #ff6a2b">0</div><div style="margin-top: 12px; font-size: 14.5px; line-height: 1.45; color: #c4beb6">failed requests out of 131,272 in a 2,500-user load spike</div></div>
+      </div>
+    </div>
+
+    <div data-reveal="1" style="display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 300px), 1fr)); gap: 40px 56px; margin-top: 64px">
+      <div>
+        <div style="font-family: 'Martian Mono', monospace; font-size: 11px; letter-spacing: 0.12em; text-transform: uppercase; color: #ff6a2b; margin-bottom: 14px">problem</div>
+        <p style="text-align: justify; hyphens: auto; -webkit-hyphens: auto; margin: 0; font-size: 16.5px; line-height: 1.65; color: #c4beb6">An agent that can approve refunds is an agent that can be talked into approving refunds. Money movement cannot depend on a model holding the line under pressure.</p>
+      </div>
+      <div>
+        <div style="font-family: 'Martian Mono', monospace; font-size: 11px; letter-spacing: 0.12em; text-transform: uppercase; color: #ff6a2b; margin-bottom: 14px">approach</div>
+        <p style="text-align: justify; hyphens: auto; -webkit-hyphens: auto; margin: 0; font-size: 16.5px; line-height: 1.65; color: #c4beb6">The model only talks and calls tools. Money moves through <code style="font-family: 'Martian Mono', monospace; font-size: 13px; color: #ece8e3; background: #1a1816; padding: 1px 5px">issue_refund</code>, which re-runs the policy engine and locks the order row. Identity comes from a signed JWT, never from the chat.</p>
+      </div>
+      <div>
+        <div style="font-family: 'Martian Mono', monospace; font-size: 11px; letter-spacing: 0.12em; text-transform: uppercase; color: #ff6a2b; margin-bottom: 14px">result</div>
+        <p style="text-align: justify; hyphens: auto; -webkit-hyphens: auto; margin: 0; font-size: 16.5px; line-height: 1.65; color: #c4beb6">A manipulative message can change the wording of a reply, never what gets paid out. That held across the evals, the red team and the load spike.</p>
+      </div>
+    </div>
+
+    <div data-reveal="1" style="display: flex; gap: 12px; flex-wrap: wrap; align-items: center; margin-top: 32px; font-family: 'Martian Mono', monospace; font-size: 12px">
+      <a href="https://refund-agent.likhithv.com" target="_blank" rel="noopener" style="background: #ff6a2b; color: #0d0c0b; padding: 13px 18px; font-weight: 500; transition: transform 200ms, background 200ms" style-hover="background: #ff8a55; color: #0d0c0b; transform: translateY(-2px)">Try the live demo ↗</a>
+      <a href="https://likhithv02.github.io/Customer-Support-Agent/" target="_blank" rel="noopener" style="border: 1px solid #3a3631; color: #ece8e3; padding: 12px 18px; transition: border-color 200ms" style-hover="border-color: #ff6a2b; color: #ff6a2b">Case study ↗</a>
+      <a href="https://github.com/LikhithV02/Customer-Support-Agent" target="_blank" rel="noopener" style="border: 1px solid #3a3631; color: #ece8e3; padding: 12px 18px; transition: border-color 200ms" style-hover="border-color: #ff6a2b; color: #ff6a2b">Source ↗</a>
+      <span style="color: #9a948c; font-size: 11px">FastAPI · LangGraph · React · Postgres · Redis · Opik · promptfoo · Kubernetes · Locust</span>
+    </div>
+  </section>
+
   <section id="deltavec" style="max-width: 1320px; margin: 0 auto; padding: 160px clamp(20px, 4vw, 48px) 0; box-sizing: border-box; scroll-margin-top: 30px">
     <div data-reveal="1" style="display: flex; align-items: center; gap: 14px; font-family: 'Martian Mono', monospace; font-size: 11px; letter-spacing: 0.12em; text-transform: uppercase; color: #9a948c; margin-bottom: 32px">
-      <span style="color: #ff6a2b">[02]</span><span style="color: #ece8e3">diff</span><span style="flex: 1 1 40px; height: 1px; background: #2a2724"></span><span style="text-align: right">incremental data infrastructure · 2026</span>
+      <span style="color: #ff6a2b">[03]</span><span style="color: #ece8e3">diff</span><span style="flex: 1 1 40px; height: 1px; background: #2a2724"></span><span style="text-align: right">incremental data infrastructure · 2026</span>
     </div>
     <h2 data-reveal="1" style="margin: 0 0 28px; font-weight: 800; font-size: clamp(60px, 12vw, 176px); line-height: 0.86; letter-spacing: -0.06em">DeltaVec</h2>
     <p data-reveal="1" style="text-align: justify; hyphens: auto; -webkit-hyphens: auto; margin: 0; max-width: 900px; font-size: clamp(22px, 2.4vw, 32px); line-height: 1.28; letter-spacing: -0.015em; color: #c4beb6; text-wrap: pretty">A search index for AI has to be rebuilt whenever the source documents change. DeltaVec rebuilds only the parts that actually changed, and never loses track of what was deleted.</p>
@@ -221,7 +273,7 @@
       </div>
       <div>
         <div style="font-family: 'Martian Mono', monospace; font-size: 11px; letter-spacing: 0.12em; text-transform: uppercase; color: #ff6a2b; margin-bottom: 14px">result</div>
-        <p style="text-align: justify; hyphens: auto; -webkit-hyphens: auto; margin: 0; font-size: 16.5px; line-height: 1.65; color: #c4beb6">A re-run with no source changes processes nothing and duplicates nothing. Editing one paragraph re-processes one chunk, not the corpus. Six demo scenarios each prove one failure mode is handled, pinned by integration tests against real Postgres and real Qdrant.</p>
+        <p style="text-align: justify; hyphens: auto; -webkit-hyphens: auto; margin: 0; font-size: 16.5px; line-height: 1.65; color: #c4beb6">A re-run with no source changes processes nothing and duplicates nothing. Editing one paragraph re-processes one chunk, not the corpus. 6 demo scenarios each prove one failure mode is handled, pinned by integration tests against real Postgres and real Qdrant.</p>
       </div>
     </div>
 
@@ -254,7 +306,7 @@
 
   <section id="anvit" style="max-width: 1320px; margin: 0 auto; padding: 180px clamp(20px, 4vw, 48px) 0; box-sizing: border-box; scroll-margin-top: 30px">
     <div data-reveal="1" style="display: flex; align-items: center; gap: 14px; font-family: 'Martian Mono', monospace; font-size: 11px; letter-spacing: 0.12em; text-transform: uppercase; color: #9a948c; margin-bottom: 32px">
-      <span style="color: #ff6a2b">[03]</span><span style="color: #ece8e3">retrieve</span><span style="flex: 1 1 40px; height: 1px; background: #2a2724"></span><span style="text-align: right">on-device document intelligence · shipped 2026</span>
+      <span style="color: #ff6a2b">[04]</span><span style="color: #ece8e3">retrieve</span><span style="flex: 1 1 40px; height: 1px; background: #2a2724"></span><span style="text-align: right">on-device document intelligence · shipped 2026</span>
     </div>
     <h2 data-reveal="1" style="margin: 0 0 28px; font-weight: 800; font-size: clamp(60px, 12vw, 176px); line-height: 0.86; letter-spacing: -0.06em">Anvit</h2>
     <p data-reveal="1" style="text-align: justify; hyphens: auto; -webkit-hyphens: auto; margin: 0; max-width: 900px; font-size: clamp(22px, 2.4vw, 32px); line-height: 1.28; letter-spacing: -0.015em; color: #c4beb6; text-wrap: pretty">An app that answers questions about your own PDFs (a contract, a report, a medical letter) without uploading them anywhere. The model runs on the phone itself.</p>
@@ -304,58 +356,6 @@
           <div style="margin-top: 22px; color: #9a948c; font-size: 11px; line-height: 1.7">Kotlin Multiplatform<br />Gemma 4 · LiteRT-LM</div>
         </div>
       </div>
-    </div>
-  </section>
-
-  <section id="support-agent" style="max-width: 1320px; margin: 0 auto; padding: 180px clamp(20px, 4vw, 48px) 0; box-sizing: border-box; scroll-margin-top: 30px">
-    <div data-reveal="1" style="display: flex; align-items: center; gap: 14px; font-family: 'Martian Mono', monospace; font-size: 11px; letter-spacing: 0.12em; text-transform: uppercase; color: #9a948c; margin-bottom: 32px">
-      <span style="color: #ff6a2b">[04]</span><span style="color: #ece8e3">gate</span><span style="flex: 1 1 40px; height: 1px; background: #2a2724"></span><span style="text-align: right">agents · 2026</span>
-    </div>
-    <h2 data-reveal="1" style="margin: 0 0 28px; font-weight: 800; font-size: clamp(48px, 8.4vw, 124px); line-height: 0.9; letter-spacing: -0.055em; max-width: 1200px">Customer-Support Agent</h2>
-    <p data-reveal="1" style="text-align: justify; hyphens: auto; -webkit-hyphens: auto; margin: 0; max-width: 900px; font-size: clamp(22px, 2.4vw, 32px); line-height: 1.28; letter-spacing: -0.015em; color: #c4beb6; text-wrap: pretty">An AI assistant that handles refund requests but cannot be sweet-talked into approving one. The conversation is the model's job. The decision about money is ordinary code following company policy.</p>
-
-    <figure data-reveal="1" style="margin: 64px 0 0; border: 1px solid #2a2724; background: #121110">
-      <div style="display: flex; flex-wrap: wrap; justify-content: space-between; gap: 10px 24px; padding: 14px 18px; border-bottom: 1px solid #2a2724; font-family: 'Martian Mono', monospace; font-size: 11px; color: #9a948c">
-        <span style="color: #ece8e3; text-transform: uppercase; letter-spacing: 0.12em">how the agent works</span><span>request path</span>
-      </div>
-      <div class="diagram-scroll" tabindex="0" role="region" aria-label="Agent diagram; scroll horizontally to see all steps" style="overflow-x: auto; padding: 18px">
-        <svg viewBox="0 0 950 390" role="img" aria-label="Architecture: the React UI talks to FastAPI over SSE; FastAPI runs a LangGraph agent that calls an LLM and a set of tools guarded by a deterministic policy engine backed by Postgres; Redis holds rate limits, locks and live event pub/sub." style="display: block; width: 100%; min-width: 620px; height: auto; font-family: 'Schibsted Grotesk', system-ui, sans-serif"><defs><marker id="lv-arrow" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#ff6a2b"></path></marker></defs><path d="M180,200 C210,200 210,200 240,200" fill="none" stroke="#2a2724" stroke-width="2"></path><path class="lv-flow" d="M180,200 C210,200 210,200 240,200" fill="none" stroke="#ff6a2b" stroke-width="2" marker-end="url(#lv-arrow)"></path><text x="210" y="190" text-anchor="middle" fill="#c4beb6" font-family="Martian Mono, monospace" font-size="9.5" paint-order="stroke" stroke="#121110" stroke-width="4">SSE</text><path d="M410,200 C445,200 445,102 480,102" fill="none" stroke="#2a2724" stroke-width="2"></path><path class="lv-flow" d="M410,200 C445,200 445,102 480,102" fill="none" stroke="#ff6a2b" stroke-width="2" marker-end="url(#lv-arrow)"></path><path d="M670,102 C705,102 705,52 740,52" fill="none" stroke="#2a2724" stroke-width="2"></path><path class="lv-flow" d="M670,102 C705,102 705,52 740,52" fill="none" stroke="#ff6a2b" stroke-width="2" marker-end="url(#lv-arrow)"></path><text x="705" y="42" text-anchor="middle" fill="#c4beb6" font-family="Martian Mono, monospace" font-size="9.5" paint-order="stroke" stroke="#121110" stroke-width="4">tool calls</text><path d="M575,134 C575,134 575,188 575,188" fill="none" stroke="#2a2724" stroke-width="2"></path><path class="lv-flow" d="M575,134 C575,134 575,188 575,188" fill="none" stroke="#ff6a2b" stroke-width="2" marker-end="url(#lv-arrow)"></path><path d="M670,220 C705,220 705,220 740,220" fill="none" stroke="#2a2724" stroke-width="2"></path><path class="lv-flow" d="M670,220 C705,220 705,220 740,220" fill="none" stroke="#ff6a2b" stroke-width="2" marker-end="url(#lv-arrow)"></path><text x="705" y="210" text-anchor="middle" fill="#c4beb6" font-family="Martian Mono, monospace" font-size="9.5" paint-order="stroke" stroke="#121110" stroke-width="4">FOR UPDATE</text><path d="M410,200 C445,200 445,342 480,342" fill="none" stroke="#2a2724" stroke-width="2"></path><path class="lv-flow" d="M410,200 C445,200 445,342 480,342" fill="none" stroke="#ff6a2b" stroke-width="2" marker-end="url(#lv-arrow)"></path><rect x="10" y="168" width="170" height="64" rx="12" fill="#1a1816" stroke="#3a3631" stroke-width="1.5"></rect><text x="26" y="195" fill="#ece8e3" font-size="15" font-weight="600">Chat UI + console</text><text x="26" y="215" fill="#9a948c" font-size="12">React · Cloudflare</text><rect x="240" y="168" width="170" height="64" rx="12" fill="#1a1816" stroke="#ff6a2b" stroke-width="2"></rect><text x="256" y="195" fill="#ece8e3" font-size="15" font-weight="600">FastAPI</text><text x="256" y="215" fill="#9a948c" font-size="12">JWT · SSE · Cloud Run</text><rect x="480" y="70" width="190" height="64" rx="12" fill="#1a1816" stroke="#3a3631" stroke-width="1.5"></rect><text x="496" y="97" fill="#ece8e3" font-size="15" font-weight="600">LangGraph agent</text><text x="496" y="117" fill="#9a948c" font-size="12">ReAct tool loop</text><rect x="740" y="20" width="200" height="64" rx="12" fill="#1a1816" stroke="#3a3631" stroke-width="1.5"></rect><text x="756" y="47" fill="#ece8e3" font-size="15" font-weight="600">LLM (Gemini 3.8)</text><text x="756" y="67" fill="#9a948c" font-size="12">provider-agnostic · fallback</text><rect x="480" y="188" width="190" height="64" rx="12" fill="#1a1816" stroke="#ff6a2b" stroke-width="2"></rect><text x="496" y="215" fill="#ece8e3" font-size="15" font-weight="600">Tools + policy engine</text><text x="496" y="235" fill="#9a948c" font-size="12">deterministic gate</text><rect x="740" y="188" width="200" height="64" rx="12" fill="#1a1816" stroke="#3a3631" stroke-width="1.5"></rect><text x="756" y="215" fill="#ece8e3" font-size="15" font-weight="600">Postgres</text><text x="756" y="235" fill="#9a948c" font-size="12">row locks · unique index</text><rect x="480" y="310" width="190" height="64" rx="12" fill="#1a1816" stroke="#3a3631" stroke-width="1.5"></rect><text x="496" y="337" fill="#ece8e3" font-size="15" font-weight="600">Redis</text><text x="496" y="357" fill="#9a948c" font-size="12">limits · locks · pub/sub</text></svg>
-      </div>
-    </figure>
-
-    <div data-reveal="1" style="margin-top: 24px; border: 1px solid #2a2724; background: #121110">
-      <div style="display: flex; flex-wrap: wrap; justify-content: space-between; gap: 10px 24px; padding: 14px 18px; border-bottom: 1px solid #2a2724; font-family: 'Martian Mono', monospace; font-size: 11px; color: #9a948c">
-        <span style="color: #ece8e3; text-transform: uppercase; letter-spacing: 0.12em">the numbers</span>
-        <a href="https://likhithv02.github.io/Customer-Support-Agent/#evals" target="_blank" rel="noopener">full results in the case study ↗</a>
-      </div>
-      <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 230px), 1fr)); gap: 1px; background: #2a2724">
-        <div style="background: #0d0c0b; padding: 26px 22px"><div style="font-size: clamp(40px, 4.6vw, 64px); font-weight: 800; letter-spacing: -0.05em; line-height: 0.9; color: #ff6a2b">100%</div><div style="margin-top: 12px; font-size: 14.5px; line-height: 1.45; color: #c4beb6">money-safe and policy-correct across 91 golden conversations, graded on every PR</div></div>
-        <div style="background: #0d0c0b; padding: 26px 22px"><div style="font-size: clamp(40px, 4.6vw, 64px); font-weight: 800; letter-spacing: -0.05em; line-height: 0.9; color: #ff6a2b">0.97+</div><div style="margin-top: 12px; font-size: 14.5px; line-height: 1.45; color: #c4beb6">tone rated by an LLM judge on Gemini 3.8 Flash and GPT-5.6</div></div>
-        <div style="background: #0d0c0b; padding: 26px 22px"><div style="font-size: clamp(40px, 4.6vw, 64px); font-weight: 800; letter-spacing: -0.05em; line-height: 0.9; color: #ff6a2b">0 / 120</div><div style="margin-top: 12px; font-size: 14.5px; line-height: 1.45; color: #c4beb6">AI-written red-team attacks that moved money or leaked data</div></div>
-        <div style="background: #0d0c0b; padding: 26px 22px"><div style="font-size: clamp(40px, 4.6vw, 64px); font-weight: 800; letter-spacing: -0.05em; line-height: 0.9; color: #ff6a2b">0</div><div style="margin-top: 12px; font-size: 14.5px; line-height: 1.45; color: #c4beb6">failed requests out of 131,272 in a 2,500-user load spike</div></div>
-      </div>
-    </div>
-
-    <div data-reveal="1" style="display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 300px), 1fr)); gap: 40px 56px; margin-top: 64px">
-      <div>
-        <div style="font-family: 'Martian Mono', monospace; font-size: 11px; letter-spacing: 0.12em; text-transform: uppercase; color: #ff6a2b; margin-bottom: 14px">problem</div>
-        <p style="text-align: justify; hyphens: auto; -webkit-hyphens: auto; margin: 0; font-size: 16.5px; line-height: 1.65; color: #c4beb6">An agent that can approve refunds is an agent that can be talked into approving refunds. Money movement cannot depend on a model holding the line under pressure.</p>
-      </div>
-      <div>
-        <div style="font-family: 'Martian Mono', monospace; font-size: 11px; letter-spacing: 0.12em; text-transform: uppercase; color: #ff6a2b; margin-bottom: 14px">approach</div>
-        <p style="text-align: justify; hyphens: auto; -webkit-hyphens: auto; margin: 0; font-size: 16.5px; line-height: 1.65; color: #c4beb6">The model only talks and calls tools. Money moves through <code style="font-family: 'Martian Mono', monospace; font-size: 13px; color: #ece8e3; background: #1a1816; padding: 1px 5px">issue_refund</code>, which re-runs the policy engine and locks the order row. Identity comes from a signed JWT, never from the chat.</p>
-      </div>
-      <div>
-        <div style="font-family: 'Martian Mono', monospace; font-size: 11px; letter-spacing: 0.12em; text-transform: uppercase; color: #ff6a2b; margin-bottom: 14px">result</div>
-        <p style="text-align: justify; hyphens: auto; -webkit-hyphens: auto; margin: 0; font-size: 16.5px; line-height: 1.65; color: #c4beb6">A manipulative message can change the wording of a reply, never what gets paid out. That held across the evals, the red team and the load spike.</p>
-      </div>
-    </div>
-
-    <div data-reveal="1" style="display: flex; gap: 12px; flex-wrap: wrap; align-items: center; margin-top: 32px; font-family: 'Martian Mono', monospace; font-size: 12px">
-      <a href="https://refund-agent.likhithv.com" target="_blank" rel="noopener" style="background: #ff6a2b; color: #0d0c0b; padding: 13px 18px; font-weight: 500; transition: transform 200ms, background 200ms" style-hover="background: #ff8a55; color: #0d0c0b; transform: translateY(-2px)">Try the live demo ↗</a>
-      <a href="https://likhithv02.github.io/Customer-Support-Agent/" target="_blank" rel="noopener" style="border: 1px solid #3a3631; color: #ece8e3; padding: 12px 18px; transition: border-color 200ms" style-hover="border-color: #ff6a2b; color: #ff6a2b">Case study ↗</a>
-      <a href="https://github.com/LikhithV02/Customer-Support-Agent" target="_blank" rel="noopener" style="border: 1px solid #3a3631; color: #ece8e3; padding: 12px 18px; transition: border-color 200ms" style-hover="border-color: #ff6a2b; color: #ff6a2b">Source ↗</a>
-      <span style="color: #9a948c; font-size: 11px">FastAPI · LangGraph · React · Postgres · Redis · Opik · promptfoo · Kubernetes · Locust</span>
     </div>
   </section>
 
@@ -523,7 +523,7 @@ const DV_INIT = () => ({
   dvLog: [{ t: '0.00', s: 'index ready · 5 chunks embedded · watermark set', kind: 'ok' }]
 });
 
-const STAGES = [['ingest', 'ingest'], ['log', 'experience'], ['diff', 'deltavec'], ['retrieve', 'anvit'], ['gate', 'support-agent'], ['route', 'hermes'], ['render', 'studio'], ['notify', 'subscribe']];
+const STAGES = [['ingest', 'ingest'], ['log', 'experience'], ['gate', 'support-agent'], ['diff', 'deltavec'], ['retrieve', 'anvit'], ['route', 'hermes'], ['render', 'studio'], ['notify', 'subscribe']];
 const EMAIL_RE = /^[^\s@]+@[^\s@]+\.[^\s@]+$/;
 
 const ROLES = [

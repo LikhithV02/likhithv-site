@@ -18,7 +18,7 @@
 {\large Applied AI Engineer}\\[4pt]
 {\small \href{mailto:likhithv02@gmail.com}{likhithv02@gmail.com} $|$ +91 9480417715 $|$ \href{https://likhithv.com}{likhithv.com} $|$ \href{https://www.linkedin.com/in/likhith-v-597643223/}{LinkedIn} $|$ \href{https://github.com/likhithv02}{GitHub}}
 \section*{Summary}
-Applied AI engineer with 2+ years of experience building and evaluating enterprise AI systems. Currently in a global advanced materials company's AI governance team, scoring use cases against its responsible AI policy, designing pre-deployment tests and monitoring live systems. Previously built retrieval-augmented generation (RAG) components for one of the largest insurance providers, improving measured answer accuracy by 20\% and lowering operating costs by 2\%. Also shipped Anvit, an offline document assistant on Google Play, and built an adversarially tested refund agent.
+Applied AI engineer with 2+ years of experience building and evaluating enterprise AI systems. Currently in a global advanced materials company's AI governance team, scoring use cases against its responsible AI policy, designing pre-deployment tests and monitoring live systems. Previously built retrieval-augmented generation (RAG) components for one of the largest insurance providers, improving measured answer accuracy by 20\% and lowering operating costs by 2\%. Also built a refund agent that enforces policy at the point of payment, with 0 unauthorized refunds across 120 adversarial tests, and DeltaVec, a pipeline that re-embeds only changed content.
 \section*{Professional experience}
 \entry{AI Engineer \enspace|\enspace Networth Corp}{Oct 2024 -- Present}
 \client{Current client: AI governance team at a global advanced materials company}
@@ -39,27 +39,25 @@ Applied AI engineer with 2+ years of experience building and evaluating enterpri
 \vspace{3pt}
 \entry{AI/ML Intern \enspace|\enspace PG-AGI}{Dec 2023 -- Jun 2024}
 \begin{itemize}
-\item Led six proofs of concept and two production GenAI projects. Took HireXtra's recruiting agent from requirements to implementation, connecting candidate search, calls and transcript evaluation.
+\item Led 6 proofs of concept and 2 production GenAI projects. Took HireXtra's recruiting agent from requirements to implementation, connecting candidate search, calls and transcript evaluation.
 \item Built FastAPI services to filter candidate profiles in MongoDB, trigger calls and turn transcripts into reports.
 \end{itemize}
 \section*{Selected projects}
 \entry{Refund Agent \enspace|\enspace Agent evaluation and reliability}{\href{https://likhithv02.github.io/Customer-Support-Agent/}{Case study} $\cdot$ \href{https://refund-agent.likhithv.com}{Demo} $\cdot$ \href{https://github.com/LikhithV02/Customer-Support-Agent}{GitHub}}
 \begin{itemize}
 \item Built a LangGraph support agent with a deterministic refund policy check inside the tool that writes the transaction. Scored 83 conversations on each pull request. Gemini and GPT each returned the correct policy decision on all 83.
-\item Ran 120 adversarial conversations with Promptfoo. Observed no unauthorized refunds or data leaks in those tests.
-\item Load-tested the backend using Locust and a scripted LLM. A 2,500-user simulated spike completed 131,272 requests with zero failures. Profiling and tuning raised throughput from 35 to 53 turns per second.
+\item Ran 120 adversarial conversations with Promptfoo, including multi-turn attacks. Observed 0 unauthorized refunds or data leaks, and fixed 3 issues the tests exposed.
+\item Took customer identity from signed JWTs, and used row locks and a unique index to prevent double refunds.
+\item Load-tested the backend using Locust and a scripted LLM. A 2,500-user simulated spike completed 131,272 requests with 0 failures. Profiling and tuning raised throughput from 35 to 53 turns per second.
+\item Streamed each tool call and policy decision to a live console. Deployed on Cloud Run with LLM provider failover.
 \end{itemize}
 \vspace{3pt}
 \entry{DeltaVec \enspace|\enspace Incremental vector indexing}{\href{https://likhithv02.github.io/DeltaVec/}{Demo} $\cdot$ \href{https://github.com/LikhithV02/DeltaVec}{GitHub}}
 \begin{itemize}
 \item Kept a Qdrant index in sync with changing PostgreSQL records. Content hashes skip unchanged chunks, deterministic IDs make retries safe, and reconciliation removes vectors left behind by source deletions.
 \item Orchestrated syncs and data checks in Dagster. Built a FastAPI demo showing which chunks an edit re-embeds.
-\end{itemize}
-\vspace{3pt}
-\entry{Anvit \enspace|\enspace On-device document assistant}{\href{https://play.google.com/store/apps/details?id=com.likhith.anvit}{Google Play} $\cdot$ \href{https://github.com/LikhithV02/Anvit}{GitHub}}
-\begin{itemize}
-\item Shipped an Android app that answers questions about PDFs and Word documents offline with Gemma 4 and LiteRT-LM. Combined keyword and vector retrieval with citations to the source passage.
-\item Routed simple questions to a single retrieval pass and decomposed multi-document questions into subqueries. Used relevance checks to trigger a second search when evidence was weak.
+\item Retried failed embeddings and parked bad chunks in a dead-letter queue, so a bad document cannot block a run.
+\item Isolated tenants with PostgreSQL row-level security and scoped vector queries, tested on each vector store.
 \end{itemize}
 \section*{Technical skills}
 {\small
